@@ -5,6 +5,8 @@ A beautiful, modern "Coming Soon" page with animated particles, countdown timer,
 ![Version](https://img.shields.io/badge/version-1.0.0-blue.svg)
 ![License](https://img.shields.io/badge/license-MIT-green.svg)
 
+![Landing Page Preview](./landing_page.png)
+
 ## ✨ Features
 
 - 🎨 **Modern Design** - Beautiful gradient background with glassmorphism effects
